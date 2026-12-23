@@ -1,0 +1,982 @@
+[
+  {
+    "id": "P-001",
+    "name": "黄铜台灯「萤火」",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 180,
+    "tags": [
+      "黄铜",
+      "民国",
+      "暖光"
+    ],
+    "location": "A1-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-002",
+    "name": "绿玻璃银行灯",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 240,
+    "tags": [
+      "玻璃",
+      "复古",
+      "台灯"
+    ],
+    "location": "A1-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-003",
+    "name": "煤油提灯",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 90,
+    "tags": [
+      "铁皮",
+      "做旧",
+      "户外"
+    ],
+    "location": "A1-03",
+    "condition": "aged",
+    "repair": true,
+    "repairNote": "灯芯老化，待更换"
+  },
+  {
+    "id": "P-004",
+    "name": "纸罩落地灯",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 160,
+    "tags": [
+      "纸",
+      "落地灯"
+    ],
+    "location": "A1-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-005",
+    "name": "三头烛台",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 68,
+    "tags": [
+      "黄铜",
+      "烛台",
+      "民国"
+    ],
+    "location": "A1-05",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-006",
+    "name": "折叠马灯",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 75,
+    "tags": [
+      "户外",
+      "铁皮",
+      "马灯"
+    ],
+    "location": "A1-06",
+    "condition": "fair",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-007",
+    "name": "墨绿搪瓷壁灯",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 110,
+    "tags": [
+      "搪瓷",
+      "壁灯",
+      "复古"
+    ],
+    "location": "A1-07",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-008",
+    "name": "舞台追光灯泡组",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "灯具",
+    "price": 120,
+    "tags": [
+      "舞台",
+      "灯光"
+    ],
+    "location": "A1-08",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-009",
+    "name": "藤编扶手椅",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 320,
+    "tags": [
+      "藤编",
+      "客厅"
+    ],
+    "location": "A2-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-010",
+    "name": "胡桃木边几",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 280,
+    "tags": [
+      "胡桃木",
+      "边几"
+    ],
+    "location": "A2-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-011",
+    "name": "三扇折叠屏风",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 360,
+    "tags": [
+      "屏风",
+      "木作",
+      "中式"
+    ],
+    "location": "A2-03",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-012",
+    "name": "铁艺床头架",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 210,
+    "tags": [
+      "铁艺",
+      "卧室"
+    ],
+    "location": "A2-04",
+    "condition": "fair",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-013",
+    "name": "旧木书桌",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 400,
+    "tags": [
+      "木作",
+      "书桌"
+    ],
+    "location": "A2-05",
+    "condition": "aged",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-014",
+    "name": "帆布行军床",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 150,
+    "tags": [
+      "帆布",
+      "户外"
+    ],
+    "location": "A2-06",
+    "condition": "aged",
+    "repair": true,
+    "repairNote": "帆布面破损，待缝补"
+  },
+  {
+    "id": "P-015",
+    "name": "酒红绒矮凳",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 95,
+    "tags": [
+      "丝绒",
+      "矮凳"
+    ],
+    "location": "A2-07",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-016",
+    "name": "白桦木衣帽架",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 170,
+    "tags": [
+      "白桦木",
+      "衣帽架"
+    ],
+    "location": "A2-08",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-017",
+    "name": "黄铜花架",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 130,
+    "tags": [
+      "黄铜",
+      "花架"
+    ],
+    "location": "A2-09",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-018",
+    "name": "竹制博古架",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "家具",
+    "price": 260,
+    "tags": [
+      "竹编",
+      "博古架",
+      "中式"
+    ],
+    "location": "A2-10",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-019",
+    "name": "锡制茶壶",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 140,
+    "tags": [
+      "锡器",
+      "茶具"
+    ],
+    "location": "A3-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-020",
+    "name": "青花瓷壶",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 220,
+    "tags": [
+      "瓷器",
+      "茶具",
+      "中式"
+    ],
+    "location": "A3-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-021",
+    "name": "铜火锅",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 260,
+    "tags": [
+      "铜器",
+      "火锅",
+      "民国"
+    ],
+    "location": "A3-03",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-022",
+    "name": "玻璃醒酒器",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 85,
+    "tags": [
+      "玻璃",
+      "酒具"
+    ],
+    "location": "A3-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-023",
+    "name": "红边搪瓷托盘",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 45,
+    "tags": [
+      "搪瓷",
+      "托盘"
+    ],
+    "location": "A3-05",
+    "condition": "fair",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-024",
+    "name": "粗陶酒坛",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 70,
+    "tags": [
+      "陶器",
+      "酒具"
+    ],
+    "location": "A3-06",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-025",
+    "name": "银边咖啡杯碟",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 60,
+    "tags": [
+      "瓷器",
+      "咖啡具"
+    ],
+    "location": "A3-07",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-026",
+    "name": "竹编食盒",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "器皿",
+    "price": 88,
+    "tags": [
+      "竹编",
+      "食盒"
+    ],
+    "location": "A3-08",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-027",
+    "name": "手摇铃",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "乐器",
+    "price": 66,
+    "tags": [
+      "黄铜",
+      "铃",
+      "打击乐"
+    ],
+    "location": "A4-01",
+    "condition": "good",
+    "repair": true,
+    "repairNote": "摇柄松动，待加固"
+  },
+  {
+    "id": "P-028",
+    "name": "旧口琴",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "乐器",
+    "price": 58,
+    "tags": [
+      "口琴",
+      "吹奏"
+    ],
+    "location": "A4-02",
+    "condition": "aged",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-029",
+    "name": "木箱鼓",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "乐器",
+    "price": 230,
+    "tags": [
+      "木作",
+      "打击乐"
+    ],
+    "location": "A4-03",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-030",
+    "name": "三角铁",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "乐器",
+    "price": 36,
+    "tags": [
+      "铁器",
+      "打击乐"
+    ],
+    "location": "A4-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-031",
+    "name": "小军鼓",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "乐器",
+    "price": 310,
+    "tags": [
+      "打击乐",
+      "鼓"
+    ],
+    "location": "A4-05",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-032",
+    "name": "尤克里里",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "乐器",
+    "price": 260,
+    "tags": [
+      "弦乐",
+      "木作"
+    ],
+    "location": "A4-06",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-033",
+    "name": "牛皮手提箱",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "箱包",
+    "price": 180,
+    "tags": [
+      "牛皮",
+      "行李箱",
+      "民国"
+    ],
+    "location": "A5-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-034",
+    "name": "木胎漆奁",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "箱包",
+    "price": 240,
+    "tags": [
+      "漆器",
+      "中式",
+      "妆匣"
+    ],
+    "location": "A5-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-035",
+    "name": "铁皮饼干盒",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "箱包",
+    "price": 42,
+    "tags": [
+      "铁皮",
+      "复古"
+    ],
+    "location": "A5-03",
+    "condition": "fair",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "P-036",
+    "name": "帆布邮差包",
+    "type": "prop",
+    "typeLabel": "道具",
+    "category": "箱包",
+    "price": 120,
+    "tags": [
+      "帆布",
+      "包"
+    ],
+    "location": "A5-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-001",
+    "name": "呢料军大衣",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 480,
+    "tags": [
+      "羊毛",
+      "大衣",
+      "冬季"
+    ],
+    "location": "B1-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-002",
+    "name": "丝绒燕尾服",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 620,
+    "tags": [
+      "丝绒",
+      "礼服",
+      "男装"
+    ],
+    "location": "B1-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-003",
+    "name": "米色风衣",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 360,
+    "tags": [
+      "风衣",
+      "通勤"
+    ],
+    "location": "B1-03",
+    "condition": "fair",
+    "repair": true,
+    "repairNote": "腰带扣脱落，待修复"
+  },
+  {
+    "id": "C-004",
+    "name": "粗花呢短外套",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 390,
+    "tags": [
+      "粗花呢",
+      "外套"
+    ],
+    "location": "B1-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-005",
+    "name": "仿皮草披肩",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 300,
+    "tags": [
+      "披肩",
+      "冬季"
+    ],
+    "location": "B1-05",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-006",
+    "name": "工装夹克",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 280,
+    "tags": [
+      "工装",
+      "夹克"
+    ],
+    "location": "B1-06",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-007",
+    "name": "墨蓝长斗篷",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 350,
+    "tags": [
+      "斗篷",
+      "墨蓝"
+    ],
+    "location": "B1-07",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-008",
+    "name": "中式对襟褂",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "外套",
+    "price": 320,
+    "tags": [
+      "中式",
+      "盘扣"
+    ],
+    "location": "B1-08",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-009",
+    "name": "酒红丝绒长裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 560,
+    "tags": [
+      "丝绒",
+      "长裙",
+      "酒红"
+    ],
+    "location": "B2-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-010",
+    "name": "碎花棉布连衣裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 240,
+    "tags": [
+      "棉布",
+      "碎花",
+      "连衣裙"
+    ],
+    "location": "B2-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-011",
+    "name": "黑色长礼服裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 680,
+    "tags": [
+      "礼服",
+      "长裙"
+    ],
+    "location": "B2-03",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-012",
+    "name": "民国学生裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 220,
+    "tags": [
+      "民国",
+      "棉布",
+      "裙装"
+    ],
+    "location": "B2-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-013",
+    "name": "蕾丝婚纱裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 900,
+    "tags": [
+      "蕾丝",
+      "婚纱"
+    ],
+    "location": "B2-05",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-014",
+    "name": "波点伞裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 210,
+    "tags": [
+      "波点",
+      "伞裙"
+    ],
+    "location": "B2-06",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-015",
+    "name": "香槟缎面舞裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 620,
+    "tags": [
+      "缎面",
+      "舞裙"
+    ],
+    "location": "B2-07",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-016",
+    "name": "灰蓝棉麻长裙",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "裙装",
+    "price": 260,
+    "tags": [
+      "棉麻",
+      "长裙"
+    ],
+    "location": "B2-08",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-017",
+    "name": "白棉布立领衬衫",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "衬衫",
+    "price": 160,
+    "tags": [
+      "棉布",
+      "衬衫",
+      "民国"
+    ],
+    "location": "B3-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-018",
+    "name": "蓝条纹海魂衫",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "衬衫",
+    "price": 140,
+    "tags": [
+      "条纹",
+      "海魂衫"
+    ],
+    "location": "B3-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-019",
+    "name": "真丝印花衬衣",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "衬衫",
+    "price": 320,
+    "tags": [
+      "真丝",
+      "印花",
+      "衬衫"
+    ],
+    "location": "B3-03",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-020",
+    "name": "格纹法兰绒衬衫",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "衬衫",
+    "price": 180,
+    "tags": [
+      "格纹",
+      "法兰绒"
+    ],
+    "location": "B3-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-021",
+    "name": "黑色宽檐礼帽",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "配饰",
+    "price": 120,
+    "tags": [
+      "礼帽",
+      "宽檐"
+    ],
+    "location": "B4-01",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-022",
+    "name": "仿珍珠项链",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "配饰",
+    "price": 90,
+    "tags": [
+      "项链",
+      "珍珠"
+    ],
+    "location": "B4-02",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-023",
+    "name": "牛皮短靴",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "配饰",
+    "price": 260,
+    "tags": [
+      "牛皮",
+      "鞋履"
+    ],
+    "location": "B4-03",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  },
+  {
+    "id": "C-024",
+    "name": "蕾丝折扇",
+    "type": "costume",
+    "typeLabel": "服装",
+    "category": "配饰",
+    "price": 75,
+    "tags": [
+      "蕾丝",
+      "折扇"
+    ],
+    "location": "B4-04",
+    "condition": "good",
+    "repair": false,
+    "repairNote": null
+  }
+]

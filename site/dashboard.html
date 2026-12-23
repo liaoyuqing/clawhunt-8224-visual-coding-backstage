@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="截至 2026-03-16 的借还看板：五项 KPI、分类库存、逾期账龄、最近归还与 CSV 导出。">
+  <title>看板 · 幕间｜梧桐里小剧场借还台</title>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="dashboard">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="幕间 · 梧桐里小剧场借还台 首页">
+        <span class="brand-mark" aria-hidden="true">幕</span>
+        <span class="brand-text"><strong>幕间</strong><span>梧桐里小剧场 · 借还台</span></span>
+      </a>
+<nav class="main-nav" aria-label="主导航">
+      <a href="index.html">总览</a>
+      <a href="catalogue.html">目录</a>
+      <a href="loan.html">借还台</a>
+      <a href="dashboard.html" aria-current="page">看板</a>
+    </nav>
+      <div class="header-date"><span>统计日</span><strong>2026-03-16</strong></div>
+    </div>
+  </header>
+  <main id="main" class="page page-dashboard">
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">看板 · 截至 2026-03-16 周一</p>
+        <h1>今天的<em>借还盘面</em></h1>
+        <p class="lede">在借与逾期一眼看清；按时归还率保留一位小数，逾期费按件按天累计并以该件押金封顶。所有数字随借还操作即时重算。</p>
+      </div>
+      <div class="page-head-actions">
+        <button type="button" class="btn btn-ghost" id="reset-demo">重置演示数据</button>
+        <button type="button" class="btn btn-primary" id="export-csv">导出借单 CSV</button>
+      </div>
+    </div>
+
+    <section class="kpi-grid" aria-label="核心指标">
+      <div class="kpi is-primary">
+        <span class="kpi-label">在借借单</span>
+        <div class="kpi-value"><span id="kpi-active">18</span><small>张</small></div>
+        <div class="kpi-sub" id="kpi-active-sub">26 件在外 · 含本周到期</div>
+      </div>
+      <div class="kpi is-danger">
+        <span class="kpi-label">逾期借单</span>
+        <div class="kpi-value"><span id="kpi-overdue">5</span><small>张</small></div>
+        <div class="kpi-sub" id="kpi-overdue-sub">截至统计日应收 ¥155</div>
+      </div>
+      <div class="kpi is-success">
+        <span class="kpi-label">按时归还率</span>
+        <div class="kpi-value is-percent"><span id="kpi-ontime">75.0%</span></div>
+        <div class="kpi-sub" id="kpi-ontime-sub">已归还 12 张 · 按时 9 张</div>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">在借押金</span>
+        <div class="kpi-value"><small>¥</small><span id="kpi-deposit">—</span></div>
+        <div class="kpi-sub" id="kpi-deposit-sub">未还件对应押金合计</div>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">可用库存</span>
+        <div class="kpi-value"><span id="kpi-available">30</span><small>/ 60 件</small></div>
+        <div class="kpi-sub" id="kpi-available-sub">可用率 50.0% · 在借 26 · 维修 4</div>
+      </div>
+    </section>
+
+    <div class="dash-grid">
+      <section class="card" aria-labelledby="stock-title">
+        <div class="section-head">
+          <div><h2 id="stock-title">分类库存与流通</h2><p class="sub">按类别比较 60 件馆藏的可用、在借与维修构成</p></div>
+          <div class="aside">
+            <span class="legend"><span><i class="lg-available"></i>可用</span><span><i class="lg-onloan"></i>在借</span><span><i class="lg-repair"></i>维修</span></span>
+          </div>
+        </div>
+        <div class="stock-list" id="stock-list"></div>
+        <div class="stock-total"><span>合计 · 9 个类别</span><span>可用 <strong class="num" id="stock-total-available">30</strong> · 在借 <strong class="num" id="stock-total-onloan">26</strong> · 维修 <strong class="num" id="stock-total-repair">4</strong></span></div>
+      </section>
+
+      <section class="card" aria-labelledby="aging-title">
+        <div class="section-head">
+          <div><h2 id="aging-title">逾期账龄</h2><p class="sub">每张逾期借单按天累计，明细口径见右侧规则</p></div>
+          <div class="aside"><span class="count-badge is-danger" id="aging-count">5 张</span></div>
+        </div>
+        <div class="aging-list" id="aging-list"></div>
+        <p class="empty-state" id="aging-empty" hidden><strong>没有逾期借单</strong>账龄为零。</p>
+        <div class="aging-total"><span>截至 2026-03-16 应收逾期费合计</span><strong id="aging-total">¥155</strong></div>
+      </section>
+    </div>
+
+    <div class="dash-bottom">
+      <section class="card" aria-labelledby="recent-title">
+        <div class="section-head">
+          <div><h2 id="recent-title">最近归还</h2><p class="sub">已归还借单按最后一笔归还日期倒序 · 最多 6 张</p></div>
+          <div class="aside"><a class="btn btn-link" href="loan.html">去借还台</a></div>
+        </div>
+        <div class="table-wrap">
+          <table class="table recent-table">
+            <thead><tr><th>借单</th><th>借用人 / 剧目</th><th>到期日</th><th>归还日</th><th>逾期费</th></tr></thead>
+            <tbody id="recent-list"></tbody>
+          </table>
+        </div>
+        <p class="empty-state" id="recent-empty" hidden><strong>暂无归还记录</strong>归还一件物品后会出现在这里。</p>
+      </section>
+
+      <section class="card" aria-labelledby="rules-title">
+        <div class="section-head">
+          <div><h2 id="rules-title">计费与判定口径</h2><p class="sub">v3 最终版 · 与冲突时以 v3 为准</p></div>
+        </div>
+        <ul class="rule-list">
+          <li><span class="rule-mark">1</span><span><strong>押金</strong>：每件 ⌈标价 × 30%⌉ 元，向上取整到整元；借单押金为明细之和。</span></li>
+          <li><span class="rule-mark">2</span><span><strong>到期日当天归还</strong>不逾期，逾期天数 = max(0, 归还日 − 到期日)，按自然日计。</span></li>
+          <li><span class="rule-mark">3</span><span><strong>逾期费</strong>：每件每天 ¥5 × 逾期天数，按自然日整天计，单件封顶在该件押金。</span></li>
+          <li><span class="rule-mark">4</span><span><strong>在借物品</strong>不可再次借出；可用与维修物品也不能被新借单勾选。</span></li>
+          <li><span class="rule-mark">5</span><span><strong>部分归还</strong>：逐件勾选，未勾选件留在原借单继续计费，全部归还后借单关闭并计入按时率。</span></li>
+          <li><span class="rule-mark">6</span><span><strong>按时归还率</strong>：已关闭借单中，全部明细的归还日均不晚于到期日的张数 ÷ 已关闭张数，保留一位小数。</span></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>幕间 · 梧桐里小剧场道具与服装借还台</span>
+      <span>统计日 2026-03-16 · 虚构合成数据，仅作创意编程基准题</span>
+    </div>
+  </footer>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script type="module" src="./assets/js/dashboard.js"></script>
+</body>
+</html>

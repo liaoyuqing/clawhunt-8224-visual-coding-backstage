@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="60 件道具与服装的目录：按关键词、类别与可用/在借/维修三态筛选。">
+  <title>目录 · 幕间｜梧桐里小剧场借还台</title>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="catalogue">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="幕间 · 梧桐里小剧场借还台 首页">
+        <span class="brand-mark" aria-hidden="true">幕</span>
+        <span class="brand-text"><strong>幕间</strong><span>梧桐里小剧场 · 借还台</span></span>
+      </a>
+<nav class="main-nav" aria-label="主导航">
+      <a href="index.html">总览</a>
+      <a href="catalogue.html" aria-current="page">目录</a>
+      <a href="loan.html">借还台</a>
+      <a href="dashboard.html">看板</a>
+    </nav>
+      <div class="header-date"><span>统计日</span><strong>2026-03-16</strong></div>
+    </div>
+  </header>
+  <main id="main" class="page">
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">馆藏 · 道具 36 件 / 服装 24 件</p>
+        <h1>道具与服装<em>目录</em></h1>
+        <p class="lede">每件物品只此一件。押金为标价的 30%，向上取整到整元；<strong>可用</strong>可借，<strong>在借</strong>与<strong>维修</strong>不可借出。</p>
+      </div>
+      <div class="page-head-actions">
+        <a class="btn btn-ghost" href="loan.html">去借还台</a>
+      </div>
+    </div>
+
+    <section class="toolbar card" aria-label="目录筛选">
+      <div class="field">
+        <label for="search-input">关键词</label>
+        <div class="input-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg>
+          <input id="search-input" class="input" type="search" autocomplete="off" aria-describedby="search-hint">
+        </div>
+        <p id="search-hint" class="sr-only">匹配物品名称、编号、类别或标签，忽略大小写</p>
+      </div>
+      <div class="field">
+        <label for="category-select">类别</label>
+        <select id="category-select" class="select">
+              <option value="all">全部类别</option>
+              <option value="灯具">灯具 · 道具</option>
+              <option value="家具">家具 · 道具</option>
+              <option value="器皿">器皿 · 道具</option>
+              <option value="乐器">乐器 · 道具</option>
+              <option value="箱包">箱包 · 道具</option>
+              <option value="外套">外套 · 服装</option>
+              <option value="裙装">裙装 · 服装</option>
+              <option value="衬衫">衬衫 · 服装</option>
+              <option value="配饰">配饰 · 服装</option>
+        </select>
+      </div>
+      <div class="field">
+        <span class="field-label" id="status-label">状态</span>
+        <div class="status-tabs" role="group" aria-labelledby="status-label">
+          <button type="button" class="status-tab" data-status="all" aria-pressed="true">全部 <b data-count="all">60</b></button>
+          <button type="button" class="status-tab" data-status="available" aria-pressed="false">可用 <b data-count="available">30</b></button>
+          <button type="button" class="status-tab" data-status="onloan" aria-pressed="false">在借 <b data-count="onloan">26</b></button>
+          <button type="button" class="status-tab" data-status="repair" aria-pressed="false">维修 <b data-count="repair">4</b></button>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <p id="results-summary" aria-live="polite">共 <strong class="num" id="result-count">60</strong> 件 · 押金合计（当前筛选）<span class="num" id="result-deposit">¥0</span></p>
+      <button type="button" class="btn btn-link" id="clear-filters" hidden>清除全部筛选</button>
+    </div>
+    <div class="item-grid" id="item-grid"></div>
+    <div class="card empty-state catalogue-empty" id="catalogue-empty" hidden>
+      <strong>没有符合条件的物品</strong>
+      换一个关键词，或放宽类别与状态筛选。
+      <div style="margin-top: 12px"><button type="button" class="btn btn-ghost btn-small" id="empty-clear">清除筛选</button></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>幕间 · 梧桐里小剧场道具与服装借还台</span>
+      <span>统计日 2026-03-16 · 虚构合成数据，仅作创意编程基准题</span>
+    </div>
+  </footer>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script type="module" src="./assets/js/catalogue.js"></script>
+</body>
+</html>

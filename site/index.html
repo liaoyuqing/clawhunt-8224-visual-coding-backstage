@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="幕间借还台总览：本周到期、逾期清单与今日库存速览。">
+  <title>总览 · 幕间｜梧桐里小剧场借还台</title>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="overview">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="幕间 · 梧桐里小剧场借还台 首页">
+        <span class="brand-mark" aria-hidden="true">幕</span>
+        <span class="brand-text"><strong>幕间</strong><span>梧桐里小剧场 · 借还台</span></span>
+      </a>
+<nav class="main-nav" aria-label="主导航">
+      <a href="index.html" aria-current="page">总览</a>
+      <a href="catalogue.html">目录</a>
+      <a href="loan.html">借还台</a>
+      <a href="dashboard.html">看板</a>
+    </nav>
+      <div class="header-date"><span>统计日</span><strong>2026-03-16</strong></div>
+    </div>
+  </header>
+  <main id="main" class="page page-overview">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow-light">梧桐里小剧场 · 借还台</p>
+        <h1 id="hero-title">把每一件道具，<br><em>交到下一幕开场前。</em></h1>
+        <p class="hero-lede">六十件道具与服装，十八张在借单。谁在本周到期，哪一件已经逾期，这里一眼看清。</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="loan.html">新建借单</a>
+          <a class="btn btn-ghost-light" href="catalogue.html">翻看目录</a>
+        </div>
+      </div>
+      <div class="hero-ticket" aria-label="统计日 2026-03-16，周一">
+        <div class="ticket-top"><span>统计日 · 第 12 周</span><span class="ticket-no">No. 0316</span></div>
+        <div class="ticket-date"><span class="ticket-md">03</span><span class="ticket-dot">·</span><span class="ticket-md">16</span></div>
+        <div class="ticket-meta"><span>2026 年 · 周一</span><strong>梧桐里小剧场</strong></div>
+        <div class="ticket-divider" aria-hidden="true"></div>
+        <div class="ticket-foot"><span><b id="ticket-active">18</b>张在借</span><span><b id="ticket-overdue">5</b>张逾期</span></div>
+      </div>
+    </section>
+
+    <section class="ribbon" aria-label="今日速览">
+      <div class="stat-tile">
+        <span class="stat-label">在借借单</span>
+        <span class="stat-value"><span id="ov-active">18</span><small>张 · <span id="ov-active-items">26</span> 件未还</small></span>
+      </div>
+      <div class="stat-tile is-danger">
+        <span class="stat-label">逾期借单</span>
+        <span class="stat-value"><span id="ov-overdue">5</span><small>张 · 最久 <span id="ov-overdue-max">6</span> 天</small></span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-label">本周到期</span>
+        <span class="stat-value"><span id="ov-week">8</span><small>张 · 03-16 至 03-22</small></span>
+      </div>
+      <div class="stat-tile is-success">
+        <span class="stat-label">可用库存</span>
+        <span class="stat-value"><span id="ov-available">30</span><small>/ 60 件 · 可用率 <span id="ov-rate">50.0%</span></small></span>
+      </div>
+    </section>
+
+    <div class="overview-columns">
+      <section class="card" aria-labelledby="overdue-title">
+        <div class="section-head">
+          <div><h2 id="overdue-title">逾期清单</h2><p class="sub">到期日早于统计日，且仍有未还件 · 按逾期天数降序</p></div>
+          <div class="aside"><span class="count-badge is-danger" id="overdue-count">5 张</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="table overdue-table">
+            <thead><tr><th>借单 / 借用人</th><th>到期日</th><th>逾期</th><th>截至统计日应收</th></tr></thead>
+            <tbody id="overdue-list"></tbody>
+          </table>
+        </div>
+        <p class="empty-state" id="overdue-empty" hidden><strong>没有逾期借单</strong>所有在借单都在到期日之内。</p>
+      </section>
+
+      <section class="card" aria-labelledby="week-title">
+        <div class="section-head">
+          <div><h2 id="week-title">本周到期</h2><p class="sub">统计日起七个自然日内 · 按到期日升序</p></div>
+          <div class="aside"><span class="count-badge is-warn" id="week-count">8 张</span></div>
+        </div>
+        <div class="week-list" id="week-list"></div>
+        <p class="empty-state" id="week-empty" hidden><strong>本周没有到期借单</strong>可以安心准备下一场排练。</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>幕间 · 梧桐里小剧场道具与服装借还台</span>
+      <span>统计日 2026-03-16 · 虚构合成数据，仅作创意编程基准题</span>
+    </div>
+  </footer>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script type="module" src="./assets/js/overview.js"></script>
+</body>
+</html>

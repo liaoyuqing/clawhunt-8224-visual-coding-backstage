@@ -1,0 +1,15 @@
+ink #241B18 on bg #F6EFE1 => 14.74:1
+ink #241B18 on surface #FFFDF8 => 16.59:1
+ink-soft #5E5148 on surface #FFFDF8 => 7.52:1
+muted #6E625A on surface #FFFDF8 => 5.81:1
+muted #6E625A on bg #F6EFE1 => 5.16:1
+cream #FFF6E6 on primary #8C2F39 => 7.59:1
+cream #FFF6E6 on primary-deep #6B1F2A => 10.56:1
+accent-text #7A5A22 on surface #FFFDF8 => 6.24:1
+success #245B40 on success-bg #E4F0E7 => 6.77:1
+onloan #7A4C0A on onloan-bg #F8EACF => 6.16:1
+repair #56525A on repair-bg #ECE9EC => 6.34:1
+danger #9E2626 on danger-bg #F9E0DE => 6.07:1
+gold-button #D9B36C on primary-deep #6B1F2A => 5.72:1
+key tokens {"primary":"#8C2F39","primary-deep":"#6B1F2A","gold-button":"#D9B36C","bg":"#F6EFE1","ink":"#241B18"}
+EXIT=0

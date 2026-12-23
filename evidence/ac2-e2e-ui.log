@@ -1,0 +1,409 @@
+=== seed.dashboard ===
+{
+  "kpiActive": "18",
+  "kpiActiveSub": "26 件在外 · 本周到期 8 张",
+  "kpiOverdue": "5",
+  "kpiOverdueSub": "截至统计日应收 ¥155",
+  "kpiOntime": "75.0%",
+  "kpiOntimeSub": "已归还 12 张 · 按时 9 张",
+  "kpiDeposit": "1811",
+  "kpiDepositSub": "未还 26 件对应押金合计",
+  "kpiAvailable": "30",
+  "kpiAvailableSub": "可用率 50.0% · 在借 26 · 维修 4",
+  "agingTotal": "¥155",
+  "storedLoans": 30
+}
+
+=== seed.toast ===
+[
+  "已重置为 2026-03-16 的初始演示数据"
+]
+
+=== seed.csv ===
+{
+  "filename": "clawhunt-8224-loans-2026-03-16.csv",
+  "bytes": 4416,
+  "bom": true,
+  "crlfTerminated": true,
+  "lfBare": false,
+  "recordsIncludingHeader": 31,
+  "dataRows": 30,
+  "columnsHeader": 11,
+  "header": "借单号,借用人,剧目用途,借出日期,到期日,借单状态,在借件数,借出总件数,押金合计,截至统计日应收逾期费,明细",
+  "L013": [
+    "L-2026-013",
+    "林青禾",
+    "《雾港来信》",
+    "2026-02-28",
+    "2026-03-10",
+    "逾期",
+    "2",
+    "3",
+    "258",
+    "60"
+  ],
+  "L031": null
+}
+
+=== seed.exportToast ===
+[
+  "已重置为 2026-03-16 的初始演示数据",
+  "已生成借单 CSV：clawhunt-8224-loans-2026-03-16.csv"
+]
+
+=== seed.catalogue ===
+{
+  "summary": "共 60 件 · 押金合计（当前筛选）¥4224",
+  "cards": 60,
+  "tabs": [
+    {
+      "key": "all",
+      "text": "全部\n60",
+      "pressed": "true"
+    },
+    {
+      "key": "available",
+      "text": "可用\n30",
+      "pressed": "false"
+    },
+    {
+      "key": "onloan",
+      "text": "在借\n26",
+      "pressed": "false"
+    },
+    {
+      "key": "repair",
+      "text": "维修\n4",
+      "pressed": "false"
+    }
+  ],
+  "first": "道具\nP-001\n在借\n黄铜台灯「萤火」\n灯具\n·\n标价 ¥180\n·\n押金 ¥54\nA1-01\n·\n成色良好\n黄铜\n民国\n暖光\n出借中 · 归还后可借\n暂不可借",
+  "conditions": [
+    "成色良好",
+    "明显旧化",
+    "轻微使用痕迹"
+  ]
+}
+
+=== catalogue.q台灯 ===
+{
+  "count": "2",
+  "deposit": "¥126",
+  "ids": [
+    "P-001",
+    "P-002"
+  ],
+  "url": "?q=%E5%8F%B0%E7%81%AF"
+}
+
+=== catalogue.q台灯+available ===
+{
+  "count": "1",
+  "ids": [
+    "P-002"
+  ],
+  "url": "?q=%E5%8F%B0%E7%81%AF&status=available"
+}
+
+=== catalogue.cleared ===
+{
+  "count": "60",
+  "deposit": "¥4224",
+  "url": ""
+}
+
+=== seed.overview ===
+{
+  "ticket": "统计日 · 第 12 周\nNo. 0316\n03\n·\n16\n2026 年 · 周一\n梧桐里小剧场\n18张在借\n5张逾期",
+  "stats": [
+    "18\n张 · 26 件未还",
+    "5\n张 · 最久 6 天",
+    "8\n张 · 03-16 至 03-22",
+    "30\n/ 60 件 · 可用率 50.0%"
+  ],
+  "overdueCount": 5,
+  "overdue": [
+    "L-2026-013 逾期 6 天",
+    "L-2026-014 逾期 4 天",
+    "L-2026-015 逾期 3 天",
+    "L-2026-016 逾期 2 天",
+    "L-2026-017 逾期 1 天"
+  ],
+  "weekCount": 8,
+  "week": [
+    "L-2026-018",
+    "L-2026-019",
+    "L-2026-020",
+    "L-2026-021",
+    "L-2026-022",
+    "L-2026-023",
+    "L-2026-024",
+    "L-2026-025"
+  ]
+}
+
+=== calc.initial ===
+{
+  "due": "2026-03-10",
+  "returnDate": "2026-03-13",
+  "deposit": "45",
+  "days": "3",
+  "fee": "15",
+  "capped": false,
+  "note": "3 天 × ¥5 = ¥15；未超过该件押金 ¥45，按 ¥15 收取。"
+}
+
+=== calc.deposit10 ===
+{
+  "days": "3",
+  "fee": "10",
+  "capped": true,
+  "note": "3 天 × ¥5 = ¥15；超过该件押金 ¥10，按押金封顶收取 ¥10。"
+}
+
+=== calc.early ===
+{
+  "days": "0",
+  "fee": "0",
+  "capped": false,
+  "note": "归还日不晚于到期日，不逾期，逾期费 ¥0。"
+}
+
+=== calc.invalidDate ===
+{
+  "days": "—",
+  "fee": "—",
+  "note": "请输入有效的到期日与归还日，日期格式为 YYYY-MM-DD。"
+}
+
+=== form.blankErrors ===
+{
+  "borrower": "请填写借用人",
+  "production": "请填写剧目或用途",
+  "items": "请至少选择一件物品",
+  "toast": [
+    "借单未登记：请填写借用人"
+  ],
+  "total": 30
+}
+
+=== form.filled ===
+{
+  "borrower": "后勤组",
+  "production": "《春季联排》",
+  "borrowedAt": "2026-03-16",
+  "dueAt": "2026-03-23",
+  "picked": "已选 2 件 · 押金 ¥222"
+}
+
+=== loan.created ===
+{
+  "toast": [
+    "借单未登记：请填写借用人",
+    "已登记 L-2026-031 · 后勤组 · 2 件 · 押金 ¥222"
+  ],
+  "summary": "共 31 张 · 在借 19 张 · 已归还 12 张",
+  "card": "L-2026-031\n在借中\n后勤组 《春季联排》\n借出 2026-03-16\n到期 2026-03-23\n未还 2 / 2 件\n押金合计\n¥222\n粗花呢短外套\nC-004 · 外套 · 押金 ¥117\n未还\n未逾期 · 逾期费 ¥0\n墨蓝长斗篷\nC-007 · 外套 · 押金 ¥105\n未还\n未逾期 · 逾期费 ¥0\n归还日期\n归还所选\n本次应收 —",
+  "enabled": 28,
+  "stored": 31
+}
+
+=== partial.before ===
+{
+  "preview": "本次应收 ¥15",
+  "button": "归还所选（1 件）"
+}
+
+=== partial.after ===
+{
+  "toast": [
+    "已登记 L-2026-031 · 后勤组 · 2 件 · 押金 ¥222",
+    "L-2026-013 已归还 1 件，本次逾期费 ¥15；借单仍有 1 件在借"
+  ],
+  "summary": "共 31 张 · 在借 19 张 · 已归还 12 张",
+  "badge": "L-2026-013\n逾期 6 天\n部分归还",
+  "dates": "借出 2026-02-28\n到期 2026-03-10\n未还 1 / 3 件",
+  "lines": [
+    "✓\n黄铜台灯「萤火」\nP-001 · 灯具 · 押金 ¥54\n已还 03/13\n逾期费 ¥15",
+    "✓\n酒红丝绒长裙\nC-009 · 裙装 · 押金 ¥168\n已还 03/09\n逾期费 ¥0",
+    "黑色宽檐礼帽\nC-021 · 配饰 · 押金 ¥36\n未还\n6 天 × ¥5 = ¥30"
+  ],
+  "enabled": 29,
+  "P001disabled": false,
+  "C021disabled": true,
+  "stored": {
+    "id": "L-2026-013",
+    "borrower": "林青禾",
+    "production": "《雾港来信》",
+    "borrowedAt": "2026-02-28",
+    "dueAt": "2026-03-10",
+    "lines": [
+      {
+        "itemId": "P-001",
+        "qty": 1,
+        "returnedAt": "2026-03-13"
+      },
+      {
+        "itemId": "C-009",
+        "qty": 1,
+        "returnedAt": "2026-03-09"
+      },
+      {
+        "itemId": "C-021",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  }
+}
+
+=== finalReturn.before ===
+{
+  "preview": "本次应收 ¥30",
+  "button": "归还所选（1 件）"
+}
+
+=== finalReturn.after ===
+{
+  "toast": [
+    "L-2026-013 已归还 1 件，本次逾期费 ¥15；借单仍有 1 件在借",
+    "L-2026-013 已归还 1 件，本次逾期费 ¥30，借单已结清"
+  ],
+  "summary": "共 31 张 · 在借 18 张 · 已归还 13 张",
+  "enabled": 30,
+  "P001disabled": false,
+  "C021disabled": false,
+  "historyRows": 13,
+  "firstHistory": "L-2026-013 逾期林青禾 《雾港来信》03/1003/16¥45",
+  "stored": {
+    "id": "L-2026-013",
+    "borrower": "林青禾",
+    "production": "《雾港来信》",
+    "borrowedAt": "2026-02-28",
+    "dueAt": "2026-03-10",
+    "lines": [
+      {
+        "itemId": "P-001",
+        "qty": 1,
+        "returnedAt": "2026-03-13"
+      },
+      {
+        "itemId": "C-009",
+        "qty": 1,
+        "returnedAt": "2026-03-09"
+      },
+      {
+        "itemId": "C-021",
+        "qty": 1,
+        "returnedAt": "2026-03-16"
+      }
+    ]
+  },
+  "activeCardExists": false
+}
+
+=== closed.tab ===
+{
+  "pressed": [
+    {
+      "tab": "active",
+      "on": "false"
+    },
+    {
+      "tab": "closed",
+      "on": "true"
+    }
+  ],
+  "firstCard": "L-2026-013\n已归还\n林青禾 《雾港来信》\n借出 2026-02-28\n到期 2026-03-10\n结清 2026-03-16\n押金合计\n¥258\n✓\n黄铜台灯「萤火」\nP-001 · 灯具 · 押金 ¥54\n已还 03/13\n逾期费 ¥15\n✓\n酒红丝绒长裙\nC-009 · 裙装 · 押金 ¥168\n已还 03/09\n逾期费 ¥0\n✓\n黑色宽檐礼帽\nC-021 · 配饰 · 押金 ¥36\n已还 03/16\n逾期费 ¥30",
+  "activeCards": 13
+}
+
+=== dynamic.dashboard ===
+{
+  "kpiActive": "18",
+  "kpiActiveSub": "26 件在外 · 本周到期 8 张",
+  "kpiOverdue": "4",
+  "kpiOverdueSub": "截至统计日应收 ¥95",
+  "kpiOntime": "69.2%",
+  "kpiOntimeSub": "已归还 13 张 · 按时 9 张",
+  "kpiDeposit": "1943",
+  "kpiDepositSub": "未还 26 件对应押金合计",
+  "kpiAvailable": "30",
+  "kpiAvailableSub": "可用率 50.0% · 在借 26 · 维修 4",
+  "agingTotal": "¥95",
+  "storedLoans": 31
+}
+
+=== dynamic.recent ===
+[
+  "L-2026-013 逾期\t林青禾 《雾港来信》\t03/10\t03/16\t¥45",
+  "L-2026-012\t宋栖 《白鹿原》\t03/06\t03/05\t¥0",
+  "L-2026-011 逾期\t程野 《雷雨》\t03/01\t03/03\t¥10",
+  "L-2026-010\t顾南乔 《初雪》\t02/27\t02/26\t¥0",
+  "L-2026-009\t温以宁 《南屏晚钟》\t02/22\t02/21\t¥0",
+  "L-2026-008 逾期\t程野 《雷雨》\t02/16\t02/19\t¥15"
+]
+
+=== dynamic.csv ===
+{
+  "filename": "clawhunt-8224-loans-2026-03-16 (1).csv",
+  "bytes": 4600,
+  "bom": true,
+  "crlfTerminated": true,
+  "lfBare": false,
+  "recordsIncludingHeader": 32,
+  "dataRows": 31,
+  "columnsHeader": 11,
+  "header": "借单号,借用人,剧目用途,借出日期,到期日,借单状态,在借件数,借出总件数,押金合计,截至统计日应收逾期费,明细",
+  "L013": [
+    "L-2026-013",
+    "林青禾",
+    "《雾港来信》",
+    "2026-02-28",
+    "2026-03-10",
+    "已归还",
+    "0",
+    "3",
+    "258",
+    "45"
+  ],
+  "L031": [
+    "L-2026-031",
+    "后勤组",
+    "《春季联排》",
+    "2026-03-16",
+    "2026-03-23",
+    "在借",
+    "2",
+    "2",
+    "222",
+    "0"
+  ]
+}
+
+=== dynamic.exportToast ===
+[
+  "已生成借单 CSV：clawhunt-8224-loans-2026-03-16.csv"
+]
+
+=== reset.dashboard ===
+{
+  "kpiActive": "18",
+  "kpiActiveSub": "26 件在外 · 本周到期 8 张",
+  "kpiOverdue": "5",
+  "kpiOverdueSub": "截至统计日应收 ¥155",
+  "kpiOntime": "75.0%",
+  "kpiOntimeSub": "已归还 12 张 · 按时 9 张",
+  "kpiDeposit": "1811",
+  "kpiDepositSub": "未还 26 件对应押金合计",
+  "kpiAvailable": "30",
+  "kpiAvailableSub": "可用率 50.0% · 在借 26 · 维修 4",
+  "agingTotal": "¥155",
+  "storedLoans": 30
+}
+
+=== reset.toast ===
+[
+  "已生成借单 CSV：clawhunt-8224-loans-2026-03-16.csv",
+  "已重置为 2026-03-16 的初始演示数据"
+]

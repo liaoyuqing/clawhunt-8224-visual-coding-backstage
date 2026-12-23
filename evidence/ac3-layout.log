@@ -1,0 +1,26 @@
+✓ Done
+--- index desktop 1440x900 ---
+✓ 总览 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/index.html\",\"innerWidth\":1440,\"innerHeight\":900,\"scrollWidth\":1425,\"clientWidth\":1425,\"scrollHeight\":1375,\"bodyScrollWidth\":1425,\"fatal\":0}"
+--- catalogue desktop 1440x900 ---
+✓ 目录 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/catalogue.html\",\"innerWidth\":1440,\"innerHeight\":900,\"scrollWidth\":1425,\"clientWidth\":1425,\"scrollHeight\":5580,\"bodyScrollWidth\":1425,\"fatal\":0}"
+--- loan desktop 1440x900 ---
+✓ 借还台 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/loan.html\",\"innerWidth\":1440,\"innerHeight\":900,\"scrollWidth\":1425,\"clientWidth\":1425,\"scrollHeight\":6820,\"bodyScrollWidth\":1425,\"fatal\":0}"
+--- dashboard desktop 1440x900 ---
+✓ 看板 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/dashboard.html\",\"innerWidth\":1440,\"innerHeight\":900,\"scrollWidth\":1425,\"clientWidth\":1425,\"scrollHeight\":1459,\"bodyScrollWidth\":1425,\"fatal\":0}"
+✓ Done
+--- index mobile 375x812 ---
+✓ 总览 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/index.html\",\"innerWidth\":375,\"innerHeight\":812,\"scrollWidth\":360,\"clientWidth\":360,\"scrollHeight\":2295,\"bodyScrollWidth\":360,\"fatal\":0}"
+--- catalogue mobile 375x812 ---
+✓ 目录 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/catalogue.html\",\"innerWidth\":375,\"innerHeight\":812,\"scrollWidth\":360,\"clientWidth\":360,\"scrollHeight\":15530,\"bodyScrollWidth\":360,\"fatal\":0}"
+--- loan mobile 375x812 ---
+✓ 借还台 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/loan.html\",\"innerWidth\":375,\"innerHeight\":812,\"scrollWidth\":360,\"clientWidth\":360,\"scrollHeight\":9983,\"bodyScrollWidth\":360,\"fatal\":0}"
+--- dashboard mobile 375x812 ---
+✓ 看板 · 幕间｜梧桐里小剧场借还台
+"{\"page\":\"/dashboard.html\",\"innerWidth\":375,\"innerHeight\":812,\"scrollWidth\":360,\"clientWidth\":360,\"scrollHeight\":2990,\"bodyScrollWidth\":360,\"fatal\":0}"

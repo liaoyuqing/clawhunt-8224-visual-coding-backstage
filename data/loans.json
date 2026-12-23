@@ -1,0 +1,502 @@
+[
+  {
+    "id": "L-2026-001",
+    "borrower": "顾南乔",
+    "production": "《初雪》",
+    "borrowedAt": "2026-01-05",
+    "dueAt": "2026-01-10",
+    "lines": [
+      {
+        "itemId": "P-007",
+        "qty": 1,
+        "returnedAt": "2026-01-09"
+      },
+      {
+        "itemId": "C-019",
+        "qty": 1,
+        "returnedAt": "2026-01-09"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-002",
+    "borrower": "白露",
+    "production": "《小城之春》",
+    "borrowedAt": "2026-01-08",
+    "dueAt": "2026-01-12",
+    "lines": [
+      {
+        "itemId": "P-009",
+        "qty": 1,
+        "returnedAt": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-003",
+    "borrower": "顾南乔",
+    "production": "《初雪》",
+    "borrowedAt": "2026-01-15",
+    "dueAt": "2026-01-18",
+    "lines": [
+      {
+        "itemId": "C-013",
+        "qty": 1,
+        "returnedAt": "2026-01-18"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-004",
+    "borrower": "方识",
+    "production": "《夜航》",
+    "borrowedAt": "2026-01-20",
+    "dueAt": "2026-01-24",
+    "lines": [
+      {
+        "itemId": "P-012",
+        "qty": 1,
+        "returnedAt": "2026-01-26"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-005",
+    "borrower": "温以宁",
+    "production": "《南屏晚钟》",
+    "borrowedAt": "2026-02-02",
+    "dueAt": "2026-02-08",
+    "lines": [
+      {
+        "itemId": "P-002",
+        "qty": 1,
+        "returnedAt": "2026-02-06"
+      },
+      {
+        "itemId": "C-020",
+        "qty": 1,
+        "returnedAt": "2026-02-06"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-006",
+    "borrower": "宋栖",
+    "production": "《白鹿原》",
+    "borrowedAt": "2026-02-05",
+    "dueAt": "2026-02-09",
+    "lines": [
+      {
+        "itemId": "P-023",
+        "qty": 1,
+        "returnedAt": "2026-02-09"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-007",
+    "borrower": "白露",
+    "production": "《小城之春》",
+    "borrowedAt": "2026-02-10",
+    "dueAt": "2026-02-15",
+    "lines": [
+      {
+        "itemId": "C-015",
+        "qty": 1,
+        "returnedAt": "2026-02-14"
+      },
+      {
+        "itemId": "C-023",
+        "qty": 1,
+        "returnedAt": "2026-02-14"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-008",
+    "borrower": "程野",
+    "production": "《雷雨》",
+    "borrowedAt": "2026-02-12",
+    "dueAt": "2026-02-16",
+    "lines": [
+      {
+        "itemId": "P-004",
+        "qty": 1,
+        "returnedAt": "2026-02-19"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-009",
+    "borrower": "温以宁",
+    "production": "《南屏晚钟》",
+    "borrowedAt": "2026-02-18",
+    "dueAt": "2026-02-22",
+    "lines": [
+      {
+        "itemId": "P-031",
+        "qty": 1,
+        "returnedAt": "2026-02-21"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-010",
+    "borrower": "顾南乔",
+    "production": "《初雪》",
+    "borrowedAt": "2026-02-22",
+    "dueAt": "2026-02-27",
+    "lines": [
+      {
+        "itemId": "C-007",
+        "qty": 1,
+        "returnedAt": "2026-02-26"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-011",
+    "borrower": "程野",
+    "production": "《雷雨》",
+    "borrowedAt": "2026-02-25",
+    "dueAt": "2026-03-01",
+    "lines": [
+      {
+        "itemId": "P-029",
+        "qty": 1,
+        "returnedAt": "2026-03-03"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-012",
+    "borrower": "宋栖",
+    "production": "《白鹿原》",
+    "borrowedAt": "2026-03-01",
+    "dueAt": "2026-03-06",
+    "lines": [
+      {
+        "itemId": "P-034",
+        "qty": 1,
+        "returnedAt": "2026-03-05"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-013",
+    "borrower": "林青禾",
+    "production": "《雾港来信》",
+    "borrowedAt": "2026-02-28",
+    "dueAt": "2026-03-10",
+    "lines": [
+      {
+        "itemId": "P-001",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-009",
+        "qty": 1,
+        "returnedAt": "2026-03-09"
+      },
+      {
+        "itemId": "C-021",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-014",
+    "borrower": "周予安",
+    "production": "《纸月亮》",
+    "borrowedAt": "2026-03-02",
+    "dueAt": "2026-03-12",
+    "lines": [
+      {
+        "itemId": "P-010",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "P-022",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-004",
+        "qty": 1,
+        "returnedAt": "2026-03-11"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-015",
+    "borrower": "沈知夏",
+    "production": "《长夜将尽》",
+    "borrowedAt": "2026-03-04",
+    "dueAt": "2026-03-13",
+    "lines": [
+      {
+        "itemId": "P-015",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "P-033",
+        "qty": 1,
+        "returnedAt": "2026-03-15"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-016",
+    "borrower": "许棠",
+    "production": "《春昼》",
+    "borrowedAt": "2026-03-05",
+    "dueAt": "2026-03-14",
+    "lines": [
+      {
+        "itemId": "C-011",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-022",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "P-005",
+        "qty": 1,
+        "returnedAt": "2026-03-13"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-017",
+    "borrower": "唐微",
+    "production": "《镜中人》",
+    "borrowedAt": "2026-03-07",
+    "dueAt": "2026-03-15",
+    "lines": [
+      {
+        "itemId": "P-025",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-017",
+        "qty": 1,
+        "returnedAt": "2026-03-16"
+      }
+    ]
+  },
+  {
+    "id": "L-2026-018",
+    "borrower": "宋栖",
+    "production": "《白鹿原》",
+    "borrowedAt": "2026-03-06",
+    "dueAt": "2026-03-16",
+    "lines": [
+      {
+        "itemId": "P-006",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-018",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-019",
+    "borrower": "顾南乔",
+    "production": "《初雪》",
+    "borrowedAt": "2026-03-08",
+    "dueAt": "2026-03-17",
+    "lines": [
+      {
+        "itemId": "C-001",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-020",
+    "borrower": "白露",
+    "production": "《小城之春》",
+    "borrowedAt": "2026-03-09",
+    "dueAt": "2026-03-18",
+    "lines": [
+      {
+        "itemId": "P-008",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-021",
+    "borrower": "程野",
+    "production": "《雷雨》",
+    "borrowedAt": "2026-03-10",
+    "dueAt": "2026-03-19",
+    "lines": [
+      {
+        "itemId": "C-010",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-024",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-022",
+    "borrower": "温以宁",
+    "production": "《南屏晚钟》",
+    "borrowedAt": "2026-03-11",
+    "dueAt": "2026-03-20",
+    "lines": [
+      {
+        "itemId": "P-011",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-023",
+    "borrower": "方识",
+    "production": "《夜航》",
+    "borrowedAt": "2026-03-12",
+    "dueAt": "2026-03-21",
+    "lines": [
+      {
+        "itemId": "C-002",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-024",
+    "borrower": "许棠",
+    "production": "《春昼》",
+    "borrowedAt": "2026-03-12",
+    "dueAt": "2026-03-22",
+    "lines": [
+      {
+        "itemId": "P-013",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-025",
+    "borrower": "沈知夏",
+    "production": "《长夜将尽》",
+    "borrowedAt": "2026-03-13",
+    "dueAt": "2026-03-22",
+    "lines": [
+      {
+        "itemId": "P-017",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-026",
+    "borrower": "唐微",
+    "production": "《镜中人》",
+    "borrowedAt": "2026-03-14",
+    "dueAt": "2026-03-24",
+    "lines": [
+      {
+        "itemId": "P-016",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-005",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-027",
+    "borrower": "林青禾",
+    "production": "《雾港来信》",
+    "borrowedAt": "2026-03-14",
+    "dueAt": "2026-03-26",
+    "lines": [
+      {
+        "itemId": "P-018",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-028",
+    "borrower": "周予安",
+    "production": "《纸月亮》",
+    "borrowedAt": "2026-03-15",
+    "dueAt": "2026-03-28",
+    "lines": [
+      {
+        "itemId": "C-006",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "C-012",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-029",
+    "borrower": "宋栖",
+    "production": "《白鹿原》",
+    "borrowedAt": "2026-03-15",
+    "dueAt": "2026-03-30",
+    "lines": [
+      {
+        "itemId": "P-020",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  },
+  {
+    "id": "L-2026-030",
+    "borrower": "顾南乔",
+    "production": "《初雪》",
+    "borrowedAt": "2026-03-16",
+    "dueAt": "2026-04-02",
+    "lines": [
+      {
+        "itemId": "P-021",
+        "qty": 1,
+        "returnedAt": null
+      },
+      {
+        "itemId": "P-026",
+        "qty": 1,
+        "returnedAt": null
+      }
+    ]
+  }
+]

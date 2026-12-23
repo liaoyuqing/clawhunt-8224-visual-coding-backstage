@@ -1,0 +1,120 @@
+{
+  "page": "index",
+  "metrics": {
+    "page": "/index.html",
+    "title": "总览 · 幕间｜梧桐里小剧场借还台",
+    "headers": 1,
+    "navLinks": 4,
+    "current": 1,
+    "currentText": [
+      "总览"
+    ],
+    "headerHeight": "64px",
+    "headerBg": "rgb(140, 47, 57)",
+    "headerColor": "rgb(255, 246, 230)",
+    "bodyFont": "\"Microsoft YaHei\", \"PingFang SC\", \"Hiragino Sans GB\", \"Noto Sans CJK SC\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "15px",
+    "bodyColor": "rgb(36, 27, 24)",
+    "h1Font": "\"Songti SC\", STSong, SimSun, \"Noto Serif SC\", \"Source Han Serif SC\", Georgia, \"Times New Roman\", serif",
+    "externalResources": [],
+    "fatalBlocks": 0
+  }
+}
+{
+  "page": "catalogue",
+  "metrics": {
+    "page": "/catalogue.html",
+    "title": "目录 · 幕间｜梧桐里小剧场借还台",
+    "headers": 1,
+    "navLinks": 4,
+    "current": 1,
+    "currentText": [
+      "目录"
+    ],
+    "headerHeight": "64px",
+    "headerBg": "rgb(140, 47, 57)",
+    "headerColor": "rgb(255, 246, 230)",
+    "bodyFont": "\"Microsoft YaHei\", \"PingFang SC\", \"Hiragino Sans GB\", \"Noto Sans CJK SC\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "15px",
+    "bodyColor": "rgb(36, 27, 24)",
+    "h1Font": "\"Songti SC\", STSong, SimSun, \"Noto Serif SC\", \"Source Han Serif SC\", Georgia, \"Times New Roman\", serif",
+    "externalResources": [],
+    "fatalBlocks": 0
+  }
+}
+{
+  "page": "loan",
+  "metrics": {
+    "page": "/loan.html",
+    "title": "借还台 · 幕间｜梧桐里小剧场借还台",
+    "headers": 1,
+    "navLinks": 4,
+    "current": 1,
+    "currentText": [
+      "借还台"
+    ],
+    "headerHeight": "64px",
+    "headerBg": "rgb(140, 47, 57)",
+    "headerColor": "rgb(255, 246, 230)",
+    "bodyFont": "\"Microsoft YaHei\", \"PingFang SC\", \"Hiragino Sans GB\", \"Noto Sans CJK SC\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "15px",
+    "bodyColor": "rgb(36, 27, 24)",
+    "h1Font": "\"Songti SC\", STSong, SimSun, \"Noto Serif SC\", \"Source Han Serif SC\", Georgia, \"Times New Roman\", serif",
+    "externalResources": [],
+    "fatalBlocks": 0
+  }
+}
+{
+  "page": "dashboard",
+  "metrics": {
+    "page": "/dashboard.html",
+    "title": "看板 · 幕间｜梧桐里小剧场借还台",
+    "headers": 1,
+    "navLinks": 4,
+    "current": 1,
+    "currentText": [
+      "看板"
+    ],
+    "headerHeight": "64px",
+    "headerBg": "rgb(140, 47, 57)",
+    "headerColor": "rgb(255, 246, 230)",
+    "bodyFont": "\"Microsoft YaHei\", \"PingFang SC\", \"Hiragino Sans GB\", \"Noto Sans CJK SC\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "15px",
+    "bodyColor": "rgb(36, 27, 24)",
+    "h1Font": "\"Songti SC\", STSong, SimSun, \"Noto Serif SC\", \"Source Han Serif SC\", Georgia, \"Times New Roman\", serif",
+    "externalResources": [],
+    "fatalBlocks": 0
+  }
+}
+{
+  "indexTicket": {
+    "text": "统计日 · 第 12 周\nNo. 0316\n03\n·\n16\n2026 年 · 周一\n梧桐里小剧场\n18张在借\n5张逾期",
+    "rect": {
+      "top": 150,
+      "bottom": 383,
+      "left": 958,
+      "right": 1259
+    }
+  },
+  "dangerChip": {
+    "color": "rgb(158, 38, 38)",
+    "background": "rgb(249, 224, 222)"
+  }
+}
+{
+  "catalogueChips": {
+    "available": {
+      "color": "rgb(36, 91, 64)",
+      "background": "rgb(228, 240, 231)"
+    },
+    "onloan": {
+      "color": "rgb(122, 76, 10)",
+      "background": "rgb(248, 234, 207)"
+    },
+    "repair": {
+      "color": "rgb(86, 82, 90)",
+      "background": "rgb(236, 233, 236)"
+    },
+    "activeTab": "全部 60"
+  }
+}

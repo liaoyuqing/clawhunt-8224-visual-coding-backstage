@@ -1,0 +1,8 @@
+AC1 four-parts OK
+rubric V8/F10/Q6 = 24 OK
+dataset items=60 loans=30 types={"prop":36,"costume":24} categories=9 OK
+images design=4 screenshots=8 OK
+hygiene scan OK
+provenance OK
+ALL CHECKS PASSED EXIT=0
+EXIT=0

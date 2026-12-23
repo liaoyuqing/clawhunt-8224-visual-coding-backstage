@@ -1,0 +1,17 @@
+design/01-overview.png size= (1440, 900) mode= RGB bytes= 406971 reduced_unique_colors= 7716 bbox= (0, 0, 1440, 900)
+design/02-catalogue.png size= (1440, 900) mode= RGB bytes= 367205 reduced_unique_colors= 6491 bbox= (0, 0, 1440, 900)
+design/03-loan.png size= (1440, 900) mode= RGB bytes= 410633 reduced_unique_colors= 8006 bbox= (0, 0, 1440, 900)
+design/04-dashboard.png size= (1440, 900) mode= RGB bytes= 386924 reduced_unique_colors= 7912 bbox= (0, 0, 1440, 900)
+screenshots/catalogue-desktop.png size= (1440, 900) mode= RGB bytes= 165041 reduced_unique_colors= 3418 bbox= (0, 0, 1440, 900)
+screenshots/catalogue-mobile.png size= (375, 812) mode= RGB bytes= 77235 reduced_unique_colors= 5267 bbox= (0, 0, 375, 812)
+screenshots/dashboard-desktop.png size= (1440, 900) mode= RGB bytes= 215942 reduced_unique_colors= 4110 bbox= (0, 0, 1440, 900)
+screenshots/dashboard-mobile.png size= (375, 812) mode= RGB bytes= 99690 reduced_unique_colors= 6452 bbox= (0, 0, 375, 812)
+screenshots/index-desktop.png size= (1440, 900) mode= RGB bytes= 357686 reduced_unique_colors= 6723 bbox= (0, 0, 1440, 900)
+screenshots/index-mobile.png size= (375, 812) mode= RGB bytes= 122616 reduced_unique_colors= 8731 bbox= (0, 0, 375, 812)
+screenshots/loan-desktop.png size= (1440, 900) mode= RGB bytes= 189897 reduced_unique_colors= 3914 bbox= (0, 0, 1440, 900)
+screenshots/loan-mobile.png size= (375, 812) mode= RGB bytes= 84464 reduced_unique_colors= 5548 bbox= (0, 0, 375, 812)
+design/01-overview.svg bytes= 32524 viewBox1440x900= True
+design/02-catalogue.svg bytes= 29007 viewBox1440x900= True
+design/03-loan.svg bytes= 33798 viewBox1440x900= True
+design/04-dashboard.svg bytes= 34827 viewBox1440x900= True
+EXIT=0

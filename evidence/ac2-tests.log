@@ -1,0 +1,166 @@
+TAP version 13
+# Subtest: CSV：UTF-8 BOM、CRLF、11 列、30 数据行
+ok 1 - CSV：UTF-8 BOM、CRLF、11 列、30 数据行
+  ---
+  duration_ms: 3.2061
+  type: 'test'
+  ...
+# Subtest: CSV：种子行数值与规则口径一致
+ok 2 - CSV：种子行数值与规则口径一致
+  ---
+  duration_ms: 0.8998
+  type: 'test'
+  ...
+# Subtest: CSV：转义逗号、引号与换行，文件名固定
+ok 3 - CSV：转义逗号、引号与换行，文件名固定
+  ---
+  duration_ms: 0.2735
+  type: 'test'
+  ...
+# Subtest: CSV 行数据：动态归还后费用与状态更新
+ok 4 - CSV 行数据：动态归还后费用与状态更新
+  ---
+  duration_ms: 1.5544
+  type: 'test'
+  ...
+# Subtest: 日期解析：合法与非法日期
+ok 5 - 日期解析：合法与非法日期
+  ---
+  duration_ms: 3.6463
+  type: 'test'
+  ...
+# Subtest: 押金：标价 × 30%，向上取整到整元
+ok 6 - 押金：标价 × 30%，向上取整到整元
+  ---
+  duration_ms: 0.4244
+  type: 'test'
+  ...
+# Subtest: 逾期天数：到期日当天归还计 0 天，跨月按自然日
+ok 7 - 逾期天数：到期日当天归还计 0 天，跨月按自然日
+  ---
+  duration_ms: 0.1971
+  type: 'test'
+  ...
+# Subtest: 逾期费：¥5/件/天，封顶为该件押金
+ok 8 - 逾期费：¥5/件/天，封顶为该件押金
+  ---
+  duration_ms: 0.2176
+  type: 'test'
+  ...
+# Subtest: 目录三态：可用 30 / 在借 26 / 维修 4
+ok 9 - 目录三态：可用 30 / 在借 26 / 维修 4
+  ---
+  duration_ms: 1.4022
+  type: 'test'
+  ...
+# Subtest: 种子 30 张借单：在借 18 / 已结清 12 / 按时 9
+ok 10 - 种子 30 张借单：在借 18 / 已结清 12 / 按时 9
+  ---
+  duration_ms: 1.6144
+  type: 'test'
+  ...
+# Subtest: 看板汇总与期望一致
+ok 11 - 看板汇总与期望一致
+  ---
+  duration_ms: 15.6152
+  type: 'test'
+  ...
+# Subtest: 总览清单：逾期 5 单与本周到期 8 单的顺序和成员
+ok 12 - 总览清单：逾期 5 单与本周到期 8 单的顺序和成员
+  ---
+  duration_ms: 0.5234
+  type: 'test'
+  ...
+# Subtest: 借单费用：已还件按归还日、未还件按统计日
+ok 13 - 借单费用：已还件按归还日、未还件按统计日
+  ---
+  duration_ms: 0.877
+  type: 'test'
+  ...
+# Subtest: 类别构成与小计
+ok 14 - 类别构成与小计
+  ---
+  duration_ms: 1.5631
+  type: 'test'
+  ...
+# Subtest: 新建借单校验：必填、日期、物品状态与去重
+ok 15 - 新建借单校验：必填、日期、物品状态与去重
+  ---
+  duration_ms: 1.9319
+  type: 'test'
+  ...
+# Subtest: 初始化：种子借单 30 张并写入存储
+ok 16 - 初始化：种子借单 30 张并写入存储
+  ---
+  duration_ms: 1.9083
+  type: 'test'
+  ...
+# Subtest: 新建借单：编号顺延、借用人去空白、押金合计正确、物品变在借
+ok 17 - 新建借单：编号顺延、借用人去空白、押金合计正确、物品变在借
+  ---
+  duration_ms: 3.4163
+  type: 'test'
+  ...
+# Subtest: 幂等：同一请求标识重复提交两次只建一张借单
+ok 18 - 幂等：同一请求标识重复提交两次只建一张借单
+  ---
+  duration_ms: 0.7151
+  type: 'test'
+  ...
+# Subtest: 不同请求标识再次借同一物品：被在借校验拒绝，不新增借单
+ok 19 - 不同请求标识再次借同一物品：被在借校验拒绝，不新增借单
+  ---
+  duration_ms: 1.6696
+  type: 'test'
+  ...
+# Subtest: 刷新不丢：同一存储重建 store 后仍可见新借单，跨页状态一致
+ok 20 - 刷新不丢：同一存储重建 store 后仍可见新借单，跨页状态一致
+  ---
+  duration_ms: 1.4873
+  type: 'test'
+  ...
+# Subtest: 重置：恢复为 30 张种子借单并清空请求标识
+ok 21 - 重置：恢复为 30 张种子借单并清空请求标识
+  ---
+  duration_ms: 1.4502
+  type: 'test'
+  ...
+# Subtest: 损坏的存储内容回退为种子数据
+ok 22 - 损坏的存储内容回退为种子数据
+  ---
+  duration_ms: 0.8321
+  type: 'test'
+  ...
+# Subtest: 部分归还：归还 1 件，剩余件仍在借且可继续归还
+ok 23 - 部分归还：归还 1 件，剩余件仍在借且可继续归还
+  ---
+  duration_ms: 2.9147
+  type: 'test'
+  ...
+# Subtest: 部分归还逾期件：按件计费、封顶生效，剩余件继续逾期
+ok 24 - 部分归还逾期件：按件计费、封顶生效，剩余件继续逾期
+  ---
+  duration_ms: 1.5497
+  type: 'test'
+  ...
+# Subtest: 全部归还后自动结清并保留在历史中，物品可再次借出
+ok 25 - 全部归还后自动结清并保留在历史中，物品可再次借出
+  ---
+  duration_ms: 1.1225
+  type: 'test'
+  ...
+# Subtest: 归还日期与入参校验边界
+ok 26 - 归还日期与入参校验边界
+  ---
+  duration_ms: 0.8967
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# duration_ms 509.1903
+EXIT=0

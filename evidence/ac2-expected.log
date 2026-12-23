@@ -1,0 +1,38 @@
+{
+  "asOf": "2026-03-16",
+  "totalItems": 60,
+  "counts": {
+    "available": 30,
+    "onloan": 26,
+    "repair": 4
+  },
+  "activeLoans": 18,
+  "activeItems": 26,
+  "overdueLoans": 5,
+  "dueThisWeekLoans": 8,
+  "closedLoans": 12,
+  "onTimeClosed": 9,
+  "onTimeRate": "75.0",
+  "availableRate": "50.0",
+  "accruedFeeTotal": 190,
+  "overdueIds": [
+    "L-2026-013",
+    "L-2026-014",
+    "L-2026-015",
+    "L-2026-016",
+    "L-2026-017"
+  ],
+  "dueThisWeekIds": [
+    "L-2026-018",
+    "L-2026-019",
+    "L-2026-020",
+    "L-2026-021",
+    "L-2026-022",
+    "L-2026-023",
+    "L-2026-024",
+    "L-2026-025"
+  ],
+  "csvFilename": "clawhunt-8224-loans-2026-03-16.csv"
+}
+EXIT=0
+v22.22.2

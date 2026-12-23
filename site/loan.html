@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在借单台账、新建借出登记、按归还日试算逾期费与逐件归还登记。">
+  <title>借还台 · 幕间｜梧桐里小剧场借还台</title>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="loan">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="幕间 · 梧桐里小剧场借还台 首页">
+        <span class="brand-mark" aria-hidden="true">幕</span>
+        <span class="brand-text"><strong>幕间</strong><span>梧桐里小剧场 · 借还台</span></span>
+      </a>
+<nav class="main-nav" aria-label="主导航">
+      <a href="index.html">总览</a>
+      <a href="catalogue.html">目录</a>
+      <a href="loan.html" aria-current="page">借还台</a>
+      <a href="dashboard.html">看板</a>
+    </nav>
+      <div class="header-date"><span>统计日</span><strong>2026-03-16</strong></div>
+    </div>
+  </header>
+  <main id="main" class="page page-loan">
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">借还台 · 2026-03-16 周一</p>
+        <h1>借出、归还，<em>把账算清</em></h1>
+        <p class="lede">每件道具与服装只有一件。新借单校验借用人、剧目、到期日与可用性；归还时逐件勾选，逾期费按件按天计，封顶为该件押金。</p>
+      </div>
+      <div class="page-head-actions">
+        <a class="btn btn-ghost" href="index.html#overdue-title">回总览看逾期</a>
+      </div>
+    </div>
+
+    <div class="loan-layout">
+      <div class="loan-left">
+        <section class="card loan-form-card" aria-labelledby="form-title">
+          <div class="card-title-row">
+            <span class="step-no" aria-hidden="true">01</span>
+            <div><h2 id="form-title">新建借单</h2><p class="sub">借用人、剧目、借出日与到期日必填，至少选一件可用物品</p></div>
+          </div>
+          <form id="loan-form" novalidate autocomplete="off">
+            <div class="form-grid">
+              <div class="field">
+                <label for="borrower">借用人<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="borrower" name="borrower" type="text" maxlength="20" autocomplete="off" aria-describedby="borrower-error">
+                <p class="field-error" id="borrower-error"></p>
+              </div>
+              <div class="field">
+                <label for="production">剧目用途<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="production" name="production" type="text" maxlength="30" autocomplete="off" aria-describedby="production-error">
+                <p class="field-error" id="production-error"></p>
+              </div>
+              <div class="field">
+                <label for="borrowed-at">借出日<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="borrowed-at" name="borrowedAt" type="date" value="2026-03-16" min="2026-01-01" max="2026-03-16" aria-describedby="borrowed-at-error">
+                <p class="field-error" id="borrowed-at-error"></p>
+              </div>
+              <div class="field">
+                <label for="due-at">到期日<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="due-at" name="dueAt" type="date" value="2026-03-23" min="2026-01-01" aria-describedby="due-at-error">
+                <p class="field-error" id="due-at-error"></p>
+              </div>
+            </div>
+            <fieldset class="picker">
+              <legend>借出物品<span class="req" aria-hidden="true">*</span></legend>
+              <div class="picker-tools">
+                <div class="input-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg>
+                  <input class="input" id="picker-search" type="search" autocomplete="off" aria-label="筛选物品名称或编号">
+                </div>
+                <span class="picker-count" id="picker-count" aria-live="polite">已选 0 件 · ¥0</span>
+              </div>
+              <div class="picker-list" id="picker-list" role="group" aria-label="物品勾选列表"></div>
+              <p class="field-error" id="items-error"></p>
+              <p class="calc-note">只有<strong>可用</strong>物品可以借出；在借、维修中的物品置灰并标明原因。押金 = ⌈标价 × 30%⌉ 元。</p>
+            </fieldset>
+            <button class="btn btn-primary btn-block" type="submit" id="submit-loan">登记借单</button>
+          </form>
+        </section>
+
+        <section class="card calc-card" aria-labelledby="calc-title">
+          <div class="card-title-row">
+            <span class="step-no" aria-hidden="true">02</span>
+            <div><h2 id="calc-title">逾期费试算</h2><p class="sub">不计入借单，只按当前输入演示规则</p></div>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="calc-due">到期日</label>
+              <input class="input" id="calc-due" type="date" value="2026-03-10" aria-describedby="calc-note">
+            </div>
+            <div class="field">
+              <label for="calc-return">归还日</label>
+              <input class="input" id="calc-return" type="date" value="2026-03-13" aria-describedby="calc-note">
+            </div>
+            <div class="field">
+              <label for="calc-deposit">该件押金（元）</label>
+              <input class="input" id="calc-deposit" type="number" min="0" step="1" inputmode="numeric" value="45" aria-describedby="calc-note">
+            </div>
+          </div>
+          <div class="calc-result">
+            <div class="calc-metric"><span>逾期天数</span><strong><span id="calc-days">3</span> 天</strong></div>
+            <div class="calc-metric" id="calc-fee-metric"><span>本次应缴逾期费</span><strong>¥<span id="calc-fee">15</span></strong></div>
+          </div>
+          <p class="calc-note" id="calc-note" aria-live="polite">3 天 × ¥5 = ¥15；未超过该件押金 ¥45，按 ¥15 收取。</p>
+        </section>
+      </div>
+
+      <div class="loan-right">
+        <div class="loan-list-head">
+          <div><h2>借单台账</h2><p class="sub" id="loan-summary">共 30 张 · 在借 18 张</p></div>
+          <div class="loan-tabs" role="group" aria-label="借单状态筛选">
+            <button type="button" data-tab="active" aria-pressed="true">在借 <b>18</b></button>
+            <button type="button" data-tab="closed" aria-pressed="false">已归还 <b>12</b></button>
+          </div>
+        </div>
+        <div id="loan-list" aria-live="polite"></div>
+        <p class="empty-state loan-list-empty" id="loan-empty" hidden><strong>这里暂时没有借单</strong>切换上方状态，或新建一张借单。</p>
+
+        <details class="card history" id="history-details">
+          <summary>已归还借单 <span class="history-hint" id="history-hint">12 张 · 逾期费与结算日明细</span><span class="history-mark" aria-hidden="true">+</span></summary>
+          <div class="history-body">
+            <div class="table-wrap" id="history-wrap">
+              <table class="table history-table">
+                <thead><tr><th>借单</th><th>借用人 / 剧目</th><th>到期日</th><th>归还日</th><th>逾期费</th></tr></thead>
+                <tbody id="history-list"></tbody>
+              </table>
+            </div>
+            <p class="empty-state" id="history-empty" hidden>暂无已归还借单</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>幕间 · 梧桐里小剧场道具与服装借还台</span>
+      <span>统计日 2026-03-16 · 虚构合成数据，仅作创意编程基准题</span>
+    </div>
+  </footer>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script type="module" src="./assets/js/loan.js"></script>
+</body>
+</html>
